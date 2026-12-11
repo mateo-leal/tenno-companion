@@ -1,5 +1,11 @@
 # @tenno-companion/core
 
+## 0.3.3
+
+### Patch Changes
+
+- Automated data sync with warframe-public-export-plus (770729f)
+
 ## 0.3.2
 
 ### Patch Changes
